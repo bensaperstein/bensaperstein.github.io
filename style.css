@@ -190,3 +190,18 @@ input{width:18px;height:18px;accent-color:var(--ink)}
 @media(max-width:700px){.hero figcaption{bottom:-38px}}
 @media(max-width:800px){.expanded .resume{margin-left:auto}.job small{display:block}}
 #faces{line-height:1.5;font-size:15px;white-space:pre-wrap}
+
+.rank{white-space:nowrap}
+.reading article,.job>div,.title,.reading aside{min-width:0}
+.title h1,.job h2,.reading h2{text-wrap:balance}
+.title p,.reading p,.job p,.address{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+@media(max-width:800px){
+ .expanded nav{left:0;z-index:10;max-height:calc(100dvh - 85px);overflow:auto}
+ .expanded nav a,#artifacts a,.resume{min-height:44px;box-sizing:border-box}
+ .expanded nav a{padding:12px 4px}
+ .reading aside #artifacts a svg.external{display:inline-block}
+ .reading aside{gap:4px}
+ .job h2 em{display:block;font-size:.74em;line-height:1.4}
+ .address{font-size:clamp(16px,4.7vw,26px)}
+}
